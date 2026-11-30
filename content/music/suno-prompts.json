@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "content_version": "0.1.9",
+  "content_version": "0.2.0",
   "status": "PROMPTS_ONLY_NO_AUDIO_GENERATED",
   "updated": "2026-11-30",
   "note": "Suno prompt cards and the cue sheet for the Hidden Block Village soundtrack. Nothing here has been generated or heard yet. Audio never goes in this folder; see README.md.",
@@ -1087,13 +1087,19 @@
       },
       "takes": [],
       "visuals": {
-        "start_frame": "Anime film still, 16:9, wide low-angle shot. Night storm over a black ocean. A colossal full moon hangs impossibly close to the horizon, so huge it fills the upper half of the sky, cracked and glowing pale blue-white. Its gravity pulls the sea upward: a towering spiral of water rises from the ocean toward the moon like a whirlpool climbing into space. Far below, a lone shinobi stands on the surface of the water, small in the frame, dark hooded coat and red scarf whipping in the wind, a long straight blade held low. Three shark fins circle them in the waves. Lightning in the clouds, rain streaks, sea spray. Deep navy, black and moonlight-cyan palette, one red accent on the scarf. Dramatic rim light, high contrast, hand-painted anime background art, cinematic, highly detailed.",
-        "end_frame": "Anime film still, 16:9, same wide low-angle shot. After the storm, the ocean has swallowed the moon. The giant moon glows from beneath the surface as it sinks into the deep, lighting the whole sea from below in cyan and white, with light rays rising through the water. The sky above is clear and full of stars, mirrored in the still water. The lone shinobi stands on the calm surface directly above the drowned moon, dark hooded coat and red scarf hanging still, blade lowered, silhouetted against the glow. A single perfect ring of ripples spreads out from their feet. The last broken waves settle into mist. Deep navy, black and moonlight-cyan palette, one red accent on the scarf. Quiet, eerie, triumphant. Hand-painted anime background art, cinematic, highly detailed.",
+        "start_frame": "Neon anime film still, 16:9, wide low-angle shot. Night storm over a black ocean lit by neon. A colossal cracked full moon glows electric cyan, so close it fills the upper half of the sky, with hot-magenta light bleeding through its cracks. Its gravity pulls the sea up into a glowing spiral of water climbing toward the moon. A lone shinobi stands on the water, small in the frame, seen from behind: black hooded coat with a cyan neon rim light, hot-pink neon scarf whipping in the wind, a glowing magenta blade held low. Three shark fins outlined in neon cyan circle them. A neon-outlined pagoda village glows on the horizon. Magenta lightning, rain streaks catching the light, neon reflections on the waves. Cyan, magenta and hot pink on deep navy and black. Cinematic anime key art, high contrast, highly detailed.",
+        "end_frame": "Neon anime film still, 16:9, same wide low-angle shot. After the storm, the ocean has swallowed the moon: it glows electric cyan beneath the surface, lighting the sea from below, with light rays rising through the water. Clear night sky full of stars with a faint magenta and cyan aurora. The lone shinobi stands on the calm water directly above the drowned moon, seen from behind: black hooded coat with a cyan neon rim light, hot-pink neon scarf hanging still, glowing magenta blade pointed down at the water. Neon ripple rings spread from their feet. The neon-outlined pagoda village glows on the horizon, reflected in the still water. Quiet, eerie, triumphant. Cyan, magenta and hot pink on deep navy and black. Cinematic anime key art, highly detailed.",
         "motion": "The sea rises toward the moon, a tidal wave crashes over everything, the moon is dragged down into the ocean, and the water goes still.",
         "notes": [
           "Make the start frame first and use it as the end frame's reference image so the shinobi matches.",
           "Vertical: change 16:9 to 9:16. Game look: add 'blocky voxel world' to both frames."
-        ]
+        ],
+        "drawn_frames": {
+          "start": "content/music/visuals/drown-the-moon-start-frame.jpg",
+          "end": "content/music/visuals/drown-the-moon-end-frame.jpg",
+          "source": "tools/music_visuals/draw-drown-the-moon.js",
+          "note": "Original vector art drawn in code (not AI-generated), 1920x1080 JPEG in Git; the script also renders 3840x2160 PNG."
+        }
       }
     },
     {
@@ -1307,5 +1313,11 @@
       },
       "takes": []
     }
-  ]
+  ],
+  "visual_style": {
+    "look": "neon lights, anime, shinobi",
+    "palette": "electric cyan #3fe0ff, magenta #ff2bd6 and hot pink #ff1f6e on deep navy and black",
+    "rules": "Original shinobi seen in silhouette with a cyan neon rim light, a glowing blade and a hot-pink scarf; neon-outlined pagoda villages on the horizon; no franchise characters or logos.",
+    "note": "Owner's standing preference for every track's visuals."
+  }
 }
