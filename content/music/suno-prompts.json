@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "content_version": "0.2.0",
+  "content_version": "0.2.1",
   "status": "PROMPTS_ONLY_NO_AUDIO_GENERATED",
   "updated": "2026-11-30",
   "note": "Suno prompt cards and the cue sheet for the Hidden Block Village soundtrack. Nothing here has been generated or heard yet. Audio never goes in this folder; see README.md.",
@@ -1098,8 +1098,11 @@
           "start": "content/music/visuals/drown-the-moon-start-frame.jpg",
           "end": "content/music/visuals/drown-the-moon-end-frame.jpg",
           "source": "tools/music_visuals/draw-drown-the-moon.js",
-          "note": "Original vector art drawn in code (not AI-generated), 1920x1080 JPEG in Git; the script also renders 3840x2160 PNG."
-        }
+          "note": "Original vector art drawn in code (not AI-generated), 1920x1080 JPEG in Git; the script also renders 3840x2160 PNG.",
+          "clash": "content/music/visuals/drown-the-moon-clash-frame.jpg",
+          "clash_source": "tools/music_visuals/draw-drown-the-moon-clash.js"
+        },
+        "clash_frame": "Neon anime film still, 16:9, cinematic live-action camera feel with a slight dutch angle. Two shinobi collide in mid-air a split second before impact, silhouetted against a colossal cracked moon glowing electric cyan over a stormy black ocean. On the left, our shinobi in a black hooded coat with a cyan neon rim light and a hot-pink neon scarf streaming behind, thrusting a glowing magenta blade. On the right, a rival with a long ponytail and a short jacket with a magenta neon rim light, throwing a punch with a fist wrapped in swirling cyan water. The blade tip and the fist are inches apart and a white-hot spark is forming between them. Magenta and cyan motion trails behind each fighter, anime speed lines radiating from the impact point, an anamorphic lens flare, rain streaks, raindrops on the lens, film grain. A neon-outlined pagoda village far below on the horizon. Cyan, magenta and hot pink on deep navy and black. Dynamic, high contrast, cinematic anime key art, highly detailed."
       }
     },
     {
