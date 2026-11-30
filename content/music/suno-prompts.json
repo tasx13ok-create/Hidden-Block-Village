@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "content_version": "0.1.8",
+  "content_version": "0.1.9",
   "status": "PROMPTS_ONLY_NO_AUDIO_GENERATED",
   "updated": "2026-11-30",
   "note": "Suno prompt cards and the cue sheet for the Hidden Block Village soundtrack. Nothing here has been generated or heard yet. Audio never goes in this folder; see README.md.",
@@ -1085,7 +1085,16 @@
           "Japanese meaning: 深海の底から来た I came from the bottom of the deep sea; 光も届かない場所 a place even light can't reach; 牙をむけ bare your fangs; 月よ堕ちろ moon, fall; いんを結べ 息が続くうちに make the hand seal while your breath lasts; 海鳴りが叫ぶ the sea's roar is screaming; 渦を巻け銀河まで spin the whirlpool all the way to the galaxy; 鮫の群れが円を描く a pack of sharks circles; 嵐の目で待っていた I was waiting in the eye of the storm; 沈め sink. Leave Vocal Gender unset; the [Male vocal] and [Haunting female vocal] tags carry the duet."
         ]
       },
-      "takes": []
+      "takes": [],
+      "visuals": {
+        "start_frame": "Anime film still, 16:9, wide low-angle shot. Night storm over a black ocean. A colossal full moon hangs impossibly close to the horizon, so huge it fills the upper half of the sky, cracked and glowing pale blue-white. Its gravity pulls the sea upward: a towering spiral of water rises from the ocean toward the moon like a whirlpool climbing into space. Far below, a lone shinobi stands on the surface of the water, small in the frame, dark hooded coat and red scarf whipping in the wind, a long straight blade held low. Three shark fins circle them in the waves. Lightning in the clouds, rain streaks, sea spray. Deep navy, black and moonlight-cyan palette, one red accent on the scarf. Dramatic rim light, high contrast, hand-painted anime background art, cinematic, highly detailed.",
+        "end_frame": "Anime film still, 16:9, same wide low-angle shot. After the storm, the ocean has swallowed the moon. The giant moon glows from beneath the surface as it sinks into the deep, lighting the whole sea from below in cyan and white, with light rays rising through the water. The sky above is clear and full of stars, mirrored in the still water. The lone shinobi stands on the calm surface directly above the drowned moon, dark hooded coat and red scarf hanging still, blade lowered, silhouetted against the glow. A single perfect ring of ripples spreads out from their feet. The last broken waves settle into mist. Deep navy, black and moonlight-cyan palette, one red accent on the scarf. Quiet, eerie, triumphant. Hand-painted anime background art, cinematic, highly detailed.",
+        "motion": "The sea rises toward the moon, a tidal wave crashes over everything, the moon is dragged down into the ocean, and the water goes still.",
+        "notes": [
+          "Make the start frame first and use it as the end frame's reference image so the shinobi matches.",
+          "Vertical: change 16:9 to 9:16. Game look: add 'blocky voxel world' to both frames."
+        ]
+      }
     },
     {
       "id": "hbv34_uchiai",
