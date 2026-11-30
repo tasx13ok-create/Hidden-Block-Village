@@ -128,3 +128,7 @@ The first push attempt from this cloud session got HTTP 403. After GitHub access
 - Verified in client: `release/evidence/vfx-arsenal-weapons-20261113.png`. Review notes: `collaboration/fable/VFX-REVIEW-FOR-CODEX.md`.
 - Four-way dodge (V): rolls/flip/side rolls verified in client, see VFX-REVIEW-FOR-CODEX.md.
 - Enhanced the original ScrollHotbar and JutsuRail in place (HotbarFx); see VFX-REVIEW-FOR-CODEX.md.
+
+## Suno soundtrack prompts (2026-11-30)
+
+Branch `claude/eager-keller-cdiya5`. Owner asked Fable to act as their Suno prompt engineer. `content/music/suno-prompts.json` holds a 30-cue soundtrack plan mapped to the villages, the five v17 dungeons and bosses, the five coliseums, tailed-beast moves and stingers, plus 8 full Suno prompt cards (style, exclude, lyrics/arrangement, sliders). Prompts only: nothing generated or heard, and no audio in Git. Suno facts (v6 / v6-wild paid, v6-mini free) were checked against Suno's release notes on 2026-11-30.
